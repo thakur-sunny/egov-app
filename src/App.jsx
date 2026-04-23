@@ -1,11 +1,13 @@
 import Navbar from "./layouts/Navbar";
+import Hero from "./sections/Hero";
 
 function App() {
   return (
     <div>
       <Navbar />
-      <main></main>
-      <footer></footer>
+      <main>
+        <Hero />
+      </main>
     </div>
   );
 }
